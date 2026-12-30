@@ -1,0 +1,17 @@
+{
+  "name": "sgf-final-position-renderer",
+  "version": "1.0.0",
+  "description": "Render the final position of a Go game (SGF) into high-quality themed SVG and print-ready PNG.",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "render": "node src/render.mjs",
+    "fade": "node src/manhattan-fade.mjs",
+    "png": "node src/to-png.mjs",
+    "composite": "node src/composite.mjs"
+  },
+  "dependencies": {
+    "sharp": "^0.33.0"
+  },
+  "license": "MIT"
+}
